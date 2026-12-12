@@ -2,19 +2,18 @@
 
 Relay публикует локальный сайт по HTTPS через [Relay Cloud](https://relayhost.ru). Для Live Hosting оставьте компьютер и приложение включёнными. Для статического сайта на Permanent Hosting компьютер можно выключить после загрузки.
 
-## Скачать
-
-**Версия 0.6.2 проходит проверку. Установщики пока не опубликованы.**
-
-Когда выпуск будет готов, откройте [список выпусков](https://github.com/Germanfo1uli/relay-releases/releases). Выберите установщик своей системы в разделе **Assets**. У разных выпусков состав файлов может отличаться. Архивы Source code содержат документацию.
+## Скачать Relay 0.6.2
 
 | Система | Установщик |
 | --- | --- |
-| macOS 13 и новее, Apple Silicon | ARM64 DMG |
-| Windows x64 | Setup.exe |
-| Linux AMD64 или ARM64 | DEB, RPM или AppImage для своей архитектуры |
+| macOS 13 и новее, Apple Silicon | [DMG](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-macOS-arm64.dmg) |
+| Windows x64 | [Setup.exe](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Windows-x64-Setup.exe) |
+| Linux AMD64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.AppImage) |
+| Linux ARM64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.AppImage) |
 
-Устанавливайте только проверенные файлы. Сверьте SHA-256 с контрольной суммой выпуска. Если ОС предупреждает о неизвестном издателе, обратитесь в поддержку.
+[Страница выпуска](https://github.com/Germanfo1uli/relay-releases/releases/tag/v0.6.2) · [Контрольные суммы SHA-256](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/SHA256SUMS.txt)
+
+В этой версии установку и обновление выполняют вручную. Установщик Windows без подписи издателя. Сборка macOS имеет подпись ad-hoc и не прошла нотариализацию Apple. Сверьте SHA-256 перед установкой. Если система блокирует запуск, обратитесь в поддержку. Архивы Source code содержат документацию.
 
 ## Первый сайт
 
