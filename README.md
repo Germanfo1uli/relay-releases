@@ -4,7 +4,7 @@
 
 Relay — приложение для macOS, Windows и Linux, которое позволяет публиковать локальные веб-проекты по HTTPS и размещать готовые статические сайты в Relay Cloud. Поделитесь разработкой с коллегами, покажите проект заказчику или разместите собственное портфолио.
 
-[Официальный сайт](https://relayhost.ru) · [Скачать Relay](#скачать-relay-062) · [Тарифы](#тарифы) · [Поддержка](#поддержка)
+[Официальный сайт](https://relayhost.ru) · [Скачать Relay](#скачать-relay-063) · [Тарифы](#тарифы) · [Поддержка](#поддержка)
 
 ## Возможности
 
@@ -18,16 +18,16 @@ Relay — приложение для macOS, Windows и Linux, которое п
 
 > **Пример адреса:** `https://my-project.relayhost.online`. Адрес приведён для иллюстрации; доступность конкретного имени проверяется в приложении.
 
-## Скачать Relay 0.6.2
+## Скачать Relay 0.6.3
 
 | Система | Установщик |
 | --- | --- |
-| macOS 13 и новее, Apple Silicon | [DMG](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-macOS-arm64.dmg) |
-| Windows x64 | [Setup.exe](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Windows-x64-Setup.exe) |
-| Linux AMD64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-amd64.AppImage) |
-| Linux ARM64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/Relay-0.6.2-Cloud-Linux-arm64.AppImage) |
+| macOS 13 и новее, Apple Silicon | [DMG](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-macOS-arm64.dmg) |
+| Windows x64 | [Setup.exe](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Windows-x64-Setup.exe) |
+| Linux AMD64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-amd64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-amd64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-amd64.AppImage) |
+| Linux ARM64 | [DEB](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-arm64.deb) · [RPM](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-arm64.rpm) · [AppImage](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/Relay-0.6.3-Cloud-Linux-arm64.AppImage) |
 
-[Страница выпуска](https://github.com/Germanfo1uli/relay-releases/releases/tag/v0.6.2) · [Контрольные суммы SHA-256](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.2/SHA256SUMS.txt)
+[Страница выпуска](https://github.com/Germanfo1uli/relay-releases/releases/tag/v0.6.3) · [Контрольные суммы SHA-256](https://github.com/Germanfo1uli/relay-releases/releases/download/v0.6.3/SHA256SUMS.txt)
 
 ### Установка и обновление
 
@@ -38,7 +38,7 @@ Relay — приложение для macOS, Windows и Linux, которое п
 - **Linux:** выберите DEB, RPM или AppImage в зависимости от своего дистрибутива и архитектуры.
 
 > [!IMPORTANT]
-> В версии 0.6.2 обновление выполняется вручную. Сборка macOS имеет подпись ad hoc и не прошла нотариализацию Apple; установщик Windows не имеет подписи издателя. Системы безопасности могут показать предупреждение. Если запуск заблокирован или происхождение файла вызывает сомнения, обратитесь в поддержку. Не отключайте системные средства защиты.
+> Кнопка «Проверить обновления» открывает страницу релизов. Скачайте и установите новую версию вручную. Сборка macOS имеет подпись ad hoc и не прошла нотариализацию Apple; установщик Windows не имеет подписи издателя. Системы безопасности могут показать предупреждение. Если запуск заблокирован или происхождение файла вызывает сомнения, обратитесь в поддержку. Не отключайте системные средства защиты.
 
 Автоматические архивы GitHub с названием Source code содержат публичную документацию этого репозитория, а не установщики Relay.
 
